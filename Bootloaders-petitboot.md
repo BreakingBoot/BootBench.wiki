@@ -22,6 +22,8 @@ Type 2: it runs on an initialised platform and its only job is launching an OS.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for petitboot](figures/petitboot.svg)
+
 1. **Linux userspace start** -- Petitboot runs on a small Linux already booted by the platform firmware, so the kernel and drivers are in place before it starts.
 2. **device discovery** -- udev events drive discovery: disks are mounted, network interfaces configured by DHCP.
 3. **configuration parsing** -- Existing bootloader configurations found on those devices -- grub.cfg, syslinux.cfg, PXE config -- are parsed into boot options.

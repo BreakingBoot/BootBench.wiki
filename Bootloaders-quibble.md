@@ -22,6 +22,8 @@ Type 2: it prepares and launches an OS.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for quibble](figures/quibble.svg)
+
 1. **loaded by firmware** -- quibble.efi is loaded from the ESP in place of bootmgfw.efi.
 2. **registry read** -- Reads the SYSTEM hive to find the boot-start drivers and the services the kernel needs.
 3. **filesystem drivers** -- Loads its own drivers -- Btrfs, ext, NTFS -- so Windows can be booted from filesystems the official loader does not support.

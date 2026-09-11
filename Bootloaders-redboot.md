@@ -22,6 +22,8 @@ Type 3: it owns the board from reset.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for redboot](figures/redboot.svg)
+
 1. **eCos start-up** -- RedBoot is an eCos application, so the eCos HAL runs first: exception vectors, memory and cache setup.
 2. **board init** -- Platform initialisation, then flash and network drivers are brought up.
 3. **configuration load** -- Persistent configuration is read from the fconfig block in flash -- boot script, IP settings, console baud rate.

@@ -22,6 +22,8 @@ Type 2: OS selection and launch.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for easyboot](figures/easyboot.svg)
+
 1. **platform stage** -- A BIOS, UEFI, coreboot or Raspberry Pi first stage loads the Easyboot image.
 2. **menu configuration** -- Reads a simple plain-text menu file from the boot partition.
 3. **kernel selection** -- Presents entries and loads the chosen kernel, in ELF, PE or a.out form.

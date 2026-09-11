@@ -22,6 +22,8 @@ Type 1: it is the privileged firmware layer presenting a stable interface to wha
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for opensbi](figures/opensbi.svg)
+
 1. **_start** -- The first hart enters the firmware; others are held in a wait loop. Sets up the stack and the per-hart scratch space.
 2. **cold boot path** -- The boot hart relocates the firmware if needed, initialises the console and platform, and parses the device tree.
 3. **warm boot path** -- Each remaining hart initialises its own trap handling, timers and interrupt controller.

@@ -22,6 +22,8 @@ Type 2: a UEFI boot manager whose job is choosing and launching an OS.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for refind](figures/refind.svg)
+
 1. **loaded by firmware** -- refind_x64.efi is loaded from the ESP as a UEFI application, often in place of the distribution's own loader.
 2. **configuration and driver load** -- Reads refind.conf, then loads filesystem drivers from drivers_x64/ so it can read partitions the firmware cannot.
 3. **scan** -- Scans volumes for loaders, kernels and OS signatures, and builds a menu automatically from what it finds.

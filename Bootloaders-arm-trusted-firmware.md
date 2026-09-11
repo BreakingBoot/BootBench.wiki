@@ -22,6 +22,8 @@ Type 3 in this corpus: it spans reset to OS handoff. Arguably Type 1 in a staged
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for arm-trusted-firmware](figures/arm-trusted-firmware.svg)
+
 1. **BL1** -- Runs from ROM at reset in EL3. Sets up the exception vectors and minimal platform state, then loads and authenticates BL2.
 2. **BL2** -- Trusted boot firmware. Initialises DRAM, then loads and authenticates every image that follows: BL31, BL32 and BL33.
 3. **BL31** -- The EL3 runtime firmware. Installs the SMC handler, PSCI implementation and interrupt routing, and stays resident for the life of the system.

@@ -22,6 +22,8 @@ Type 1: same role and payload handoff as coreboot, different language.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for oreboot](figures/oreboot.svg)
+
 1. **bt0** -- First-stage ROM code in Rust: minimal clock and pin setup, enough to load the next stage.
 2. **bt1 / main** -- Memory controller initialisation and the remaining platform bring-up.
 3. **mainboard** -- Board-specific setup, then preparation of the payload environment.

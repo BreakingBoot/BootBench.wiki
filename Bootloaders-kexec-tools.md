@@ -22,6 +22,8 @@ Type 2: an OS-loading stage that assumes a fully initialised machine.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for kexec-tools](figures/kexec-tools.svg)
+
 1. **kexec -l** -- Loads a kernel, initrd and command line into the running kernel's memory through the kexec_load syscall.
 2. **segment placement** -- The kernel decides where the segments live, avoiding memory in use, and records them for the reboot path.
 3. **purgatory** -- A small position-independent stub is placed between the two kernels; it verifies segment checksums after the old kernel has stopped.

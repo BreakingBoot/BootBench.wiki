@@ -22,6 +22,8 @@ Type 3: reset to application.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for tock-bootloader](figures/tock-bootloader.svg)
+
 1. **board start** -- The bootloader is itself a Tock kernel image: the board file initialises chips, peripherals and the kernel.
 2. **entry check** -- Checks the bootloader entry condition -- typically a GPIO held at reset -- to decide whether to run or pass through.
 3. **protocol service** -- Serves the Tock bootloader protocol over UART or USB CDC: read, write, erase, get attributes.

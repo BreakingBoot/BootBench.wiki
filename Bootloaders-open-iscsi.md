@@ -22,6 +22,8 @@ Type 2 by association: it is boot-path infrastructure for network boot rather th
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for open-iscsi](figures/open-iscsi.svg)
+
 1. **firmware or iBFT stage** -- A network card's option ROM or the firmware establishes the initial iSCSI session and records the parameters in the iSCSI Boot Firmware Table.
 2. **initramfs start** -- Linux boots far enough to run an initramfs containing iscsistart.
 3. **session re-establishment** -- The iBFT parameters are read from /sys/firmware/ibft and the session is re- created by the in-kernel initiator.

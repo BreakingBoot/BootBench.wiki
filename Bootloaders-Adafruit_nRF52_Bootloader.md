@@ -22,6 +22,8 @@ Type 3: reset to application.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for Adafruit_nRF52_Bootloader](figures/Adafruit_nRF52_Bootloader.svg)
+
 1. **reset into bootloader** -- The nRF52 starts in the bootloader region; the MBR at the bottom of flash handles vector forwarding.
 2. **DFU trigger check** -- Enters update mode on a double-tap reset, a GPIO condition, or a request left by the application in a retained register.
 3. **interface presentation** -- Presents itself as a USB mass-storage device for UF2 drag-and-drop, a CDC serial port for nrfutil DFU, or over BLE.

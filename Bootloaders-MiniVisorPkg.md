@@ -22,6 +22,8 @@ Type 2: a UEFI-loaded stage that runs before and hands off to an OS.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for MiniVisorPkg](figures/MiniVisorPkg.svg)
+
 1. **UEFI driver load** -- MiniVisor is loaded as a UEFI driver, typically from the UEFI shell, before any OS starts.
 2. **VMX setup** -- Enables VMX operation, allocates VMCS and EPT structures for each processor.
 3. **virtualisation of the running context** -- The currently executing environment -- the firmware -- becomes the guest, with the hypervisor beneath it.

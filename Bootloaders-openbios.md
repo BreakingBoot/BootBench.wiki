@@ -22,6 +22,8 @@ Type 1: it is the firmware interface itself, exposing device abstractions rather
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for openbios](figures/openbios.svg)
+
 1. **entry and kernel bring-up** -- Architecture-specific entry code sets up a stack and starts the Forth virtual machine.
 2. **dictionary load** -- The compiled Forth dictionary is unpacked, giving the interpreter its vocabulary.
 3. **device probing** -- Drivers probe buses and instantiate packages, building the IEEE 1275 device tree under /packages.

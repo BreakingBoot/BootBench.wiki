@@ -22,6 +22,8 @@ Type 2: it sits between firmware and the OS, measuring and launching it.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for tboot-mirror](figures/tboot-mirror.svg)
+
 1. **loaded by GRUB** -- tboot is loaded as a Multiboot module ahead of the kernel or hypervisor it will measure.
 2. **pre-launch checks** -- Verifies TXT capability, the chipset, and that the SINIT ACM matches the platform.
 3. **GETSEC[SENTER]** -- Executes the measured launch: the CPU and chipset reset the dynamic PCRs, the ACM is verified by microcode, and it measures the MLE.

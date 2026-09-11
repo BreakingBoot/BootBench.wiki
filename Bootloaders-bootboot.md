@@ -22,6 +22,8 @@ Type 2: implements a protocol for handing off to an OS kernel.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for bootboot](figures/bootboot.svg)
+
 1. **platform loader** -- A per-platform first stage -- BIOS, UEFI application, coreboot payload or Raspberry Pi start.elf -- loads the BOOTBOOT image.
 2. **environment parse** -- Reads BOOTBOOT/CONFIG, a plain text key-value file on the boot partition.
 3. **initrd load** -- Locates the initial ramdisk and finds the kernel inside it (ELF or PE, at a fixed path).

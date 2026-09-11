@@ -22,6 +22,8 @@ Type 1: it presents the hardware-agnostic UEFI interface that later stages consu
 
 The SoK paper gives a full case study of this bootloader in section 3.1. See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for edk2](figures/edk2.svg)
+
 1. **SEC (Security)** -- Runs from the reset vector. Sets up temporary memory, establishes the root of trust by verifying what it loads, and finds the PEI core.
 2. **PEI (Pre-EFI Initialisation)** -- Completes CPU init and brings up permanent memory. Work is done by PEIMs, dispatched in dependency order, which record their results as HOBs.
 3. **DXE (Driver Execution Environment)** -- The core of the boot. Dispatches drivers, enumerates devices and binds drivers to them, publishes Boot Services and Runtime Services, and sets up SMM.

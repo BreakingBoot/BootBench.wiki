@@ -22,6 +22,8 @@ Type 3: reset to application on AVR.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for arduino-variometer](figures/arduino-variometer.svg)
+
 1. **bootloader** -- A stock AVR bootloader (Optiboot or similar) occupies the boot section and provides serial programming.
 2. **application start** -- The variometer firmware starts and initialises its sensors -- barometer, accelerometer, magnetometer, GPS.
 3. **calibration data load** -- Calibration values are read from EEPROM, where the separate calibration sketches in this repository wrote them.

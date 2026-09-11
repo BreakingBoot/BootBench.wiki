@@ -22,6 +22,8 @@ Type 3: hardware bring-up and OS launch in one image.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for barebox](figures/barebox.svg)
+
 1. **PBL (pre-bootloader)** -- A small compressed prologue that runs from SRAM, sets up DRAM, and decompresses barebox proper into it.
 2. **barebox proper** -- Full initialisation: driver model, filesystem layer, network stack, and the shell.
 3. **bootentry discovery** -- Boot entries are collected from bootloader spec files, scripts in /env/boot, or the device tree.

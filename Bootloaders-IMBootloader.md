@@ -22,6 +22,8 @@ Type 3: reset to application.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for IMBootloader](figures/IMBootloader.svg)
+
 1. **startup** -- Vendor startup code and the linker script place the bootloader at the base of flash.
 2. **entry check** -- Decides whether to enter update mode based on a flag or host activity.
 3. **host session** -- Talks to the IMFlasher host tool over USB or UART.

@@ -22,6 +22,8 @@ Type 1: it starts from hardware with nothing initialised and deliberately does n
 
 The SoK paper gives a full case study of this bootloader in section 3.3. See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for coreboot](figures/coreboot.svg)
+
 1. **bootblock** -- First code after the reset vector. Sets up temporary memory -- cache-as-RAM on x86 -- and loads the next stage from flash.
 2. **verstage** -- Optional. Verifies the updatable portion of flash before it is used, establishing the root of trust.
 3. **romstage** -- Initialises the memory controller and brings up DRAM, then early chipset setup.

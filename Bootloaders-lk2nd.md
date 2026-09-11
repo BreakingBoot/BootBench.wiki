@@ -22,6 +22,8 @@ Type 2: explicitly a second stage that prepares an OS.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for lk2nd](figures/lk2nd.svg)
+
 1. **stock bootloader** -- The device's own LK or ABL loads lk2nd as if it were an Android boot image.
 2. **hardware detection** -- Identifies the board, display panel and battery from the SMEM and device tree information the firmware left.
 3. **device tree fixup** -- Patches or selects a device tree matching what it detected.

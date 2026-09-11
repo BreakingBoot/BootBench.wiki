@@ -22,6 +22,8 @@ Type 3: reset to application.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for mbed-bootloader](figures/mbed-bootloader.svg)
+
 1. **reset into bootloader** -- Runs first from the start of flash.
 2. **update candidate check** -- Looks for a firmware candidate in internal or external storage, placed there by Pelion Device Management Client.
 3. **verification** -- Checks the candidate's hash and signature against the manifest the update client validated.

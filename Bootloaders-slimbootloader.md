@@ -22,6 +22,8 @@ Type 1: FSP-based silicon init with a payload handoff, the same structure as cor
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for slimbootloader](figures/slimbootloader.svg)
+
 1. **Stage1A** -- Runs from reset out of flash. Calls the Intel FSP `TempRamInit` entry to get cache-as-RAM, then loads Stage1B.
 2. **Stage1B** -- Calls FSP `FspMemoryInit` to bring up DRAM, verifies and loads Stage2, and migrates state out of temporary memory.
 3. **Stage2** -- Calls FSP `FspSiliconInit`, enumerates PCI, builds ACPI and SMBIOS tables, and prepares the payload environment.

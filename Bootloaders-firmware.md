@@ -22,6 +22,8 @@ Type 3: device firmware that owns the MCU from reset.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for firmware](figures/firmware.svg)
+
 1. **SoC ROM / second-stage loader** -- On ESP32 the mask ROM loads the second-stage bootloader from flash; on nRF52 an existing bootloader (Adafruit's or Nordic's) occupies that role.
 2. **partition selection** -- The bootloader reads the partition table and the OTA data partition to decide which application slot to run.
 3. **verification** -- Where secure boot and flash encryption are enabled, the application image's signature is checked and its flash is decrypted.

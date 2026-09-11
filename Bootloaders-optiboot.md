@@ -22,6 +22,8 @@ Type 3: reset to application on an 8-bit MCU.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for optiboot](figures/optiboot.svg)
+
 1. **reset into boot section** -- AVR fuses set the reset vector into the 512-byte boot section where Optiboot lives.
 2. **entry check** -- Decides whether to enter programming mode: a reset cause check, and a short window waiting for STK500 activity on the UART.
 3. **STK500v1 session** -- If a programmer is talking, receives pages over the serial line and writes them to flash with SPM.

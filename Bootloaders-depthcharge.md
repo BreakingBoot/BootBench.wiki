@@ -22,6 +22,8 @@ Type 2: it is the payload that coreboot (Type 1) hands off to, and it prepares a
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for depthcharge](figures/depthcharge.svg)
+
 1. **loaded as coreboot payload** -- coreboot's ramstage loads depthcharge and passes it the coreboot table, including the vboot handoff block.
 2. **vboot verification** -- Verifies the kernel partition signature against keys in the GBB and the TPM's rollback counters.
 3. **recovery or normal mode** -- Chooses between normal boot, developer mode, and recovery from removable media, based on the firmware switches.

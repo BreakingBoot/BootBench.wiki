@@ -22,6 +22,8 @@ Type 2: the OS-facing half of a LinuxBoot image; the firmware beneath it is Type
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for u-root](figures/u-root.svg)
+
 1. **initramfs start** -- The Linux kernel starts u-root's Go userland as PID 1 from an initramfs.
 2. **init and shell** -- Sets up /proc, /sys and /dev, then runs the u-root shell or a specified uinit.
 3. **boot policy** -- Commands such as `boot`, `fbnetboot` or `localboot` find boot targets on disk or over the network.

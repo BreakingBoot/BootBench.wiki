@@ -22,6 +22,8 @@ Type 1: bare-hardware bring-up that hands off to a separate OS-facing stage.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for hostboot](figures/hostboot.svg)
+
 1. **SBE** -- The Self-Boot Engine, running on the processor's on-chip controller, initialises the first core and loads the Hostboot base image.
 2. **HBBL (bootloader)** -- A small loader that verifies the base image and unpacks it into L3 cache configured as memory, because DRAM does not exist yet.
 3. **HBB (base image)** -- Sets up the kernel, tasks and the targeting model that describes every piece of hardware in the system.

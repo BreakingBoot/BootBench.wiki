@@ -22,6 +22,8 @@ Type 1: vendor packaging of Type 1 firmware.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for firmware-open](figures/firmware-open.svg)
+
 1. **coreboot bootblock/romstage/ramstage** -- Silicon and memory initialisation, using Intel FSP binaries for the parts that are not open.
 2. **EC firmware** -- Separately built firmware for the embedded controller, handling power sequencing, keyboard and thermals alongside the main boot.
 3. **EDK II payload** -- A UEFI payload runs as coreboot's payload, publishing UEFI services for the OS.

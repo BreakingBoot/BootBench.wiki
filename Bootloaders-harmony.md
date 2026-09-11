@@ -22,6 +22,8 @@ Type 3: reset to application.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for harmony](figures/harmony.svg)
+
 1. **reset into bootloader** -- The Harmony bootloader occupies the reset region of the PIC32 or SAM device.
 2. **trigger evaluation** -- A configurable trigger -- GPIO, a RAM pattern written by the application, or a missing valid application -- decides whether to enter update mode.
 3. **transport service** -- Serves the selected transport: UART, USB (device or host), CAN, Ethernet/UDP or SD card.

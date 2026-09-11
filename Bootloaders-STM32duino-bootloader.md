@@ -22,6 +22,8 @@ Type 3: reset to application.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for STM32duino-bootloader](figures/STM32duino-bootloader.svg)
+
 1. **reset into bootloader** -- Occupies the first 8 or 16 KB of STM32F1 flash.
 2. **button/flag check** -- Checks the BOOT jumper, a button, or a magic value left in a backup register by the application.
 3. **USB DFU enumeration** -- Enumerates as a USB DFU device using the bundled ST USB library.

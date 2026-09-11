@@ -22,6 +22,8 @@ Type 2: it starts from an already-initialised machine, is driven entirely by on-
 
 The SoK paper gives a full case study of this bootloader in section 3.5. See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for grub](figures/grub.svg)
+
 1. **boot.img** -- 512 bytes in the MBR. Its only job is to read the first sector of core.img, whose location was written into it at install time.
 2. **core.img** -- The working bootloader: kernel.img plus the handful of modules needed to reach /boot -- a disk driver, a partition map parser, a filesystem driver.
 3. **kernel.img** -- GRUB's core services: memory management, the device and filesystem abstraction, environment variables, the rescue shell.

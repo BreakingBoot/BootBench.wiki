@@ -22,6 +22,8 @@ Type 1: the canonical hardware-agnostic firmware interface.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for openfirmware](figures/openfirmware.svg)
+
 1. **reset and Forth bring-up** -- Processor-specific reset code initialises memory and starts the Forth kernel.
 2. **device tree construction** -- Probing creates the device tree; FCode drivers in expansion ROMs are interpreted and add their own nodes.
 3. **user interface** -- The `ok` prompt is available, allowing the tree to be inspected and boot variables changed.

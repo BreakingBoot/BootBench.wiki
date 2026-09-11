@@ -22,6 +22,8 @@ Type 3: reset to application.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for rustBoot](figures/rustBoot.svg)
+
 1. **reset** -- The MCU or SoC resets into rustBoot, written entirely in Rust.
 2. **partition parse** -- Reads the boot and update partition headers and their trailers.
 3. **verification** -- Checks the image digest and verifies its ECC signature using RustCrypto.

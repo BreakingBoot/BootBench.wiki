@@ -22,6 +22,8 @@ Type 3: reset to application with an update path.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for openblt](figures/openblt.svg)
+
 1. **reset into bootloader** -- OpenBLT occupies the first part of flash and runs at every reset.
 2. **backdoor window** -- For a short, configurable period it listens on the enabled transports -- RS232, CAN, USB, TCP/IP, Modbus RTU -- for a host tool requesting an update.
 3. **firmware update** -- If a session is opened, XCP commands from MicroBoot or BootCommander erase and program the application area; an SD card update path does the same from a file.

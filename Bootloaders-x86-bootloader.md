@@ -22,6 +22,8 @@ Type 2: it starts after BIOS and loads a kernel.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for x86-bootloader](figures/x86-bootloader.svg)
+
 1. **boot sector** -- 512 bytes loaded by BIOS to 0x7C00, ending in the 0xAA55 signature.
 2. **disk read** -- Uses INT 0x13 to read the rest of the loader and the kernel off the disk.
 3. **GDT and A20** -- Sets up a flat global descriptor table and enables the A20 line.

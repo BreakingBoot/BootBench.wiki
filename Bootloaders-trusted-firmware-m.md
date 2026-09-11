@@ -22,6 +22,8 @@ Type 3: reset to application on a microcontroller.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for trusted-firmware-m](figures/trusted-firmware-m.svg)
+
 1. **BL1** -- Optional immutable ROM stage on platforms that need one; verifies and loads BL2.
 2. **BL2 (MCUboot)** -- TF-M uses MCUboot as its second-stage loader to verify and, if needed, swap the secure and non-secure images.
 3. **SPE initialisation** -- The Secure Processing Environment sets up the SAU/IDAU and MPU so secure memory and peripherals are unreachable from the non-secure side.

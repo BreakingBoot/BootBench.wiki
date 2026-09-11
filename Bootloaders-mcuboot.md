@@ -22,6 +22,8 @@ Type 3: it runs from reset on the MCU and jumps straight into the application --
 
 The SoK paper gives a full case study of this bootloader in section 3.6. See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for mcuboot](figures/mcuboot.svg)
+
 1. **reset vector** -- The MCU resets into MCUboot, which occupies the first region of flash.
 2. **bootutil** -- The core library: reads the image headers and TLV trailers, validates signatures and hashes, and implements the swap logic.
 3. **slot selection** -- Decides between the primary and secondary slot based on the image trailer's flags -- a pending update, a test image awaiting confirmation, or a revert.

@@ -22,6 +22,8 @@ Type 2: configuration-driven OS loading from an initialised machine.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for syslinux](figures/syslinux.svg)
+
 1. **first sector** -- SYSLINUX, EXTLINUX and ISOLINUX each install a small loader in the volume boot record or boot image; PXELINUX is fetched over TFTP instead.
 2. **core (ldlinux.sys)** -- The core module is loaded next and provides file access, memory management and the module loader.
 3. **configuration** -- syslinux.cfg (or a PXE-specific path derived from the MAC or IP) is read and its LABEL entries become menu items.

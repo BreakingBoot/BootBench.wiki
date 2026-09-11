@@ -22,6 +22,8 @@ Type 2: it runs on top of UEFI firmware and exists solely to get an OS loader tr
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for shim](figures/shim.svg)
+
 1. **loaded by firmware** -- The firmware's BDS phase loads shimx64.efi, which is signed by a key already in the platform's db.
 2. **certificate and policy setup** -- shim installs its own verification protocol and reads MokList, MokListX and the built-in vendor certificate.
 3. **MokManager** -- If enrolment is pending, MokManager.efi runs first so the user can approve a key or hash at the console.

@@ -22,6 +22,8 @@ Type 2: a UEFI application that prepares and launches an OS.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for OpenCorePkg](figures/OpenCorePkg.svg)
+
 1. **loaded by firmware** -- OpenCore.efi is loaded from the ESP as a UEFI application, or chainloaded from another loader.
 2. **config.plist parse** -- A single property list drives everything: ACPI patches, kernel extensions, device properties, quirks and the boot picker.
 3. **ACPI and SMBIOS patching** -- Tables are added, dropped or patched before the OS sees them, and SMBIOS is rewritten to match a supported Mac model.

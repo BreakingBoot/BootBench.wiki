@@ -22,6 +22,8 @@ Type 2: a UEFI application that launches an OS.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for CloverBootloader](figures/CloverBootloader.svg)
+
 1. **CloverEFI or native UEFI** -- On legacy BIOS machines CloverEFI provides a UEFI emulation layer first; on UEFI machines CLOVERX64.efi is loaded directly.
 2. **config.plist parse** -- Configuration for patches, SMBIOS, devices and the GUI is read from a property list.
 3. **table patching** -- ACPI is patched (DSDT fixes, SSDT injection) and SMBIOS is rewritten.

@@ -22,6 +22,8 @@ Type 2: it starts from an initialised platform and prepares a kernel.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for bootloader](figures/bootloader.svg)
+
 1. **BIOS or UEFI first stage** -- On BIOS a 512-byte stage loads stage 2 and stage 3, which switch to protected then long mode; on UEFI the firmware loads the bootloader directly.
 2. **common stage** -- Shared Rust code takes over: it reads the kernel ELF from the disk image.
 3. **paging setup** -- Builds page tables, maps the kernel, and optionally maps all physical memory at a configurable offset.

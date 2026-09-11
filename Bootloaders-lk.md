@@ -22,6 +22,8 @@ Type 2 in this corpus: it runs after the SoC's primary bootloader has brought th
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for lk](figures/lk.svg)
+
 1. **reset and platform early init** -- Architecture entry code sets up the MMU, caches and stack, then calls platform early init.
 2. **kernel init** -- Brings up the threading kernel, timers and heap -- LK is a small preemptive kernel, not just a loader.
 3. **target init** -- Board-specific initialisation: display, storage, USB.

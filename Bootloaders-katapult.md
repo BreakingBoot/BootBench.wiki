@@ -22,6 +22,8 @@ Type 3: reset to application.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for katapult](figures/katapult.svg)
+
 1. **reset into bootloader** -- Katapult occupies the start of flash and runs first on every reset.
 2. **entry decision** -- Stays in the bootloader if a request flag was left in a known RAM location, a button is held, or no valid application is present.
 3. **interface bring-up** -- Brings up CAN, USB or UART using Klipper's hardware abstraction layer, stripped down.

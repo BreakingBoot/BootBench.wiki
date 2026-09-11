@@ -22,6 +22,8 @@ Type 2: it runs as an option ROM or UEFI application on an initialised machine a
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for ipxe](figures/ipxe.svg)
+
 1. **ROM or image entry** -- Runs as a PCI option ROM, a UEFI driver, or an image chainloaded by another bootloader.
 2. **driver and stack bring-up** -- Initialises the network card, then its own TCP/IP stack, DHCP client and TLS.
 3. **script execution** -- Runs an embedded or downloaded iPXE script, which decides what to boot.

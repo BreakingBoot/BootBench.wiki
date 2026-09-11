@@ -22,6 +22,8 @@ Type 1: it exposes the legacy firmware interface rather than preparing an OS, an
 
 The SoK paper gives a full case study of this bootloader in section 3.2. See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for seabios](figures/seabios.svg)
+
 1. **preinit** -- Runs in 16-bit real mode. Basic CPU and chipset setup, enough to get RAM usable.
 2. **init** -- Builds the firmware's data structures -- interrupt vector table, BIOS Data Area, PCI configuration, ACPI and SMBIOS tables.
 3. **setup** -- Loads option ROMs from PCI devices and runs them, so peripherals that need their own driver code can install it.

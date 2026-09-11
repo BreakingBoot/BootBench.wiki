@@ -22,6 +22,8 @@ Type 1: a UEFI implementation. Note it is a library repository, not a standalone
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for mu_basecore](figures/mu_basecore.svg)
+
 1. **SEC** -- As in EDK II: reset-vector code, temporary memory, root of trust.
 2. **PEI** -- Permanent memory bring-up through PEIMs, results recorded as HOBs.
 3. **DXE** -- Driver dispatch, device enumeration, Boot and Runtime Services.

@@ -22,6 +22,8 @@ Type 3: the in-ROM-equivalent stage that owns the MCU from reset.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for stm32-mw-openbl](figures/stm32-mw-openbl.svg)
+
 1. **reset or jump into Open Bootloader** -- Runs from wherever it was linked in user flash, having been started at reset or jumped to by the application.
 2. **HAL initialisation** -- Brings up clocks, power and the configured interfaces through STM32Cube HAL/LL drivers.
 3. **interface detection** -- Waits for a host on USART, I2C, SPI, USB-DFU or FDCAN and locks onto the first that speaks.

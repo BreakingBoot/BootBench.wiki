@@ -22,6 +22,8 @@ Type 2: a UEFI application that selects and starts an OS.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for systemd](figures/systemd.svg)
+
 1. **systemd-boot** -- A UEFI boot manager loaded by the firmware. It reads loader entries from the ESP and presents a menu.
 2. **loader entries** -- Plain text files under /loader/entries name a kernel, an initrd and a command line, or a single unified kernel image.
 3. **stub (UKI)** -- systemd-stub is linked into a unified kernel image so the kernel, initrd, command line and signature ship as one signed PE binary.

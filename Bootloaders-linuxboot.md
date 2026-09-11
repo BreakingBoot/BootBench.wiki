@@ -22,6 +22,8 @@ Type 2: it is the OS-loading stage layered on vendor Type 1 firmware.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for linuxboot](figures/linuxboot.svg)
+
 1. **vendor firmware PEI** -- The platform's existing UEFI firmware runs SEC and PEI to bring up memory.
 2. **DXE replacement** -- Most of the DXE volume is removed and replaced with a Linux kernel and initramfs.
 3. **Linux start** -- The kernel boots with the drivers the platform needs.

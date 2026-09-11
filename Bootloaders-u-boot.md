@@ -22,6 +22,8 @@ Type 3: SPL plus U-Boot together take the board from reset to a running OS with 
 
 The SoK paper gives a full case study of this bootloader in section 3.7. See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for u-boot](figures/u-boot.svg)
+
 1. **SoC ROM code** -- OEM code in mask ROM runs from the reset vector and does the minimum needed to load the next image, often from a fixed offset on eMMC or SPI flash.
 2. **TPL** -- Optional tertiary program loader: very early hardware setup, used where the ROM can only load a very small image. Loads SPL or VPL.
 3. **VPL** -- Optional verification program loader, which selects among multiple verified SPL binaries.

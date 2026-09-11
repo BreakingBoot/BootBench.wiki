@@ -22,6 +22,8 @@ Type 3: MCU-class reset-to-application boot.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for wolfBoot](figures/wolfBoot.svg)
+
 1. **stage1** -- On platforms that need it, a minimal first stage loads wolfBoot itself from flash into RAM.
 2. **wolfBoot start** -- Minimal HAL initialisation -- clock, flash access -- and nothing more.
 3. **image verification** -- Parses the image header, checks the SHA digest and verifies the signature with wolfCrypt, against a public key compiled into the bootloader.

@@ -22,6 +22,8 @@ Type 2: boots from an initialised platform into an OS kernel.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for limine](figures/limine.svg)
+
 1. **stage1** -- On BIOS, a 512-byte MBR/VBR stage that loads stage2. On UEFI, the firmware loads BOOTX64.EFI directly and this stage does not exist.
 2. **stage2** -- Decompresses and enters the main bootloader image.
 3. **common** -- The bootloader proper: filesystem drivers, the config parser, the menu and the terminal.

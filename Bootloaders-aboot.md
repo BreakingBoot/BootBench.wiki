@@ -22,6 +22,8 @@ Type 2: an OS-loading stage.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for aboot](figures/aboot.svg)
+
 1. **SRM console** -- Alpha's SRM firmware initialises the machine and reads the bootstrap blocks from the boot device.
 2. **bootstrap loader** -- The bootblock loads aboot itself from the reserved area at the start of the disk.
 3. **filesystem access** -- aboot reads ext2, ISO 9660 or UFS directly to find the kernel.

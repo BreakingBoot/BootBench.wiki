@@ -22,6 +22,8 @@ Type 2: a UEFI application that loads a kernel.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for tosaithe](figures/tosaithe.svg)
+
 1. **loaded by firmware** -- A UEFI application started from the ESP.
 2. **configuration** -- Reads its menu configuration and presents entries.
 3. **image load** -- Loads a Linux kernel, chainloads another EFI program, or loads a TSBP kernel.

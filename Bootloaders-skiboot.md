@@ -22,6 +22,8 @@ Type 2: it starts from hostboot's initialised state and prepares an OS.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for skiboot](figures/skiboot.svg)
+
 1. **entry from Hostboot** -- Hostboot loads skiboot into memory and enters it with a pointer to the HDAT hardware description.
 2. **HDAT parse** -- Converts HDAT into a flattened device tree describing processors, memory, PCIe and service interfaces.
 3. **hardware init** -- Initialises PCIe, the interrupt controller, NVRAM and the console.

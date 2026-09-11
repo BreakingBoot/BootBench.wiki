@@ -22,10 +22,12 @@ Type 1: firmware-level bring-up from reset.
 
 See [Boot-Stages](Boot-Stages) for the eight-stage model these phases map onto.
 
+![Boot timeline for LakeBIOS](figures/LakeBIOS.svg)
+
 1. **reset entry** -- Executes from the reset vector in flash and sets up an environment for C code.
 2. **chipset initialisation** -- Brings up the emulated northbridge/southbridge -- QEMU I440FX-PIIX and Q35-ICH9 are the supported targets.
 3. **device setup** -- Enumerates and configures PCI devices, bridges, disk controllers and displays through a hardware abstraction layer.
-4. **frontend** -- A legacy BIOS frontend presents the interface the next stage expects; UEFI-style services are a work in progress.
+4. **frontend** -- A legacy BIOS frontend presents the interface the next stage expects; UEFI- style services are a work in progress.
 
 ### Passing data between stages
 
